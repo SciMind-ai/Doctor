@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Jon Egbert, MD | Revere Health Vineyard Family Medicine</title>
+<meta name="description" content="Family medicine for all ages with Dr. Jon Egbert, MD. Same-day appointments, English and Spanish. Seeing patients in Orem, UT. Call 801-812-5494.">
+
+<!-- SOCIAL SHARING IMAGE:
+     og:image must be a FULL web address to work on Facebook, WhatsApp, etc.
+     After you publish, replace https://YOUR-SITE.com with your real domain. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Jon Egbert, MD | Vineyard Family Medicine">
+<meta property="og:description" content="Personalized family medicine in English and Spanish. Same-day appointments. Call 801-812-5494.">
+<meta property="og:image" content="https://YOUR-SITE.com/dr-egbert.jpg">
+<meta property="og:image:alt" content="Dr. Jon Egbert, MD at Revere Health Vineyard Family Medicine">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Revere Health Vineyard Family Medicine, home">
+    <!-- Brand mark (simple geometric cross in a rounded shield). Swap for an official logo file if you have one. -->
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+      <path d="M20 2 35 8v11c0 9.500-6 15.500-15 19C11 34.500 5 28.500 5 19V8z" fill="#2B4C7E"/>
+      <path d="M17.500 11h5v6.500H29v5h-6.500V29h-5v-6.500H11v-5h6.500z" fill="#fff"/>
+      <circle cx="30" cy="10" r="3" fill="#C8A988"/>
+    </svg>
+    <span><strong>Revere Health</strong> <span class="bar">|</span> <span class="sub">Vineyard Family Medicine</span></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav" aria-label="Main">
+    <a href="#about">About Dr. Egbert</a>
+    <a href="#services">Services</a>
+    <a href="#location">Location &amp; Hours</a>
+    <a href="#appointment">Request Appointment</a>
+  </nav>
+  <div class="header-cta">
+    <span class="same-day">Same-Day Appointments Available</span>
+    <a class="btn btn-primary" href="tel:8018125494">Call 801-812-5494</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="badge">NOW ACCEPTING NEW PATIENTS • SAME-DAY APPOINTMENTS AVAILABLE</p>
+        <h1>Your Family Deserves a Doctor Who Cares.</h1>
+        <p class="lead">Personalized family medicine for patients of all ages with Dr. Jon Egbert, MD — providing compassionate care in both English and Spanish.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary btn-lg" href="tel:8018125494">Call 801-812-5494 Today</a>
+          <a class="btn btn-outline btn-lg" href="#appointment">Schedule a Visit</a>
+        </div>
+      </div>
+
+      <figure class="photo-card">
+        <!-- IMAGE: front-of-site photo is the clinic building (./clinic-building.jpg, same folder as index.html).
+             Keep width/height so the page doesn't jump while loading. -->
+        <img src="./clinic-building.jpg" width="720" height="538" fetchpriority="high"
+             alt="Front entrance of the Revere Health Allergy, Asthma &amp; Immunology building in Orem, Utah">
+        <figcaption><strong>Revere Health Allergy, Asthma &amp; Immunology building</strong><span>Temporarily seeing patients in Orem, UT</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section tint" id="about">
+    <div class="wrap about-grid">
+      <figure class="photo-card photo-tall">
+        <!-- Same image, cropped taller. object-position (in styles.css) keeps his face in frame. -->
+        <img src="./dr-egbert.jpg" width="1344" height="756" loading="lazy"
+             alt="Dr. Jon Egbert, MD at Revere Health Vineyard Family Medicine">
+      </figure>
+      <div>
+        <h2>About Dr. Jon Egbert, MD</h2>
+        <p class="kicker">Board-Certified Family Medicine &amp; General Practitioner</p>
+        <blockquote>You deserve a doctor who listens.</blockquote>
+        <p>That belief guides every visit. Dr. Egbert takes the time to hear your concerns, answers your questions in plain language, and works with you on a plan that fits your life.</p>
+        <ul class="ticks">
+          <li><strong>All ages:</strong> care for children, adults, and seniors in one office.</li>
+          <li><strong>Bilingual:</strong> visits and support in English and Spanish.</li>
+          <li><strong>Whole-family focus:</strong> prevention, everyday illness, and ongoing health.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <h2>Medical services</h2>
+      <p class="intro">Care for the health needs your family faces most often.</p>
+      <div class="cards">
+        <article class="card"><h3>Preventive Care &amp; Wellness</h3><p>Annual exams and yearly physicals, including an overview of your annual blood work.</p></article>
+        <article class="card"><h3>Same-Day &amp; Acute Care</h3><p>Sick today? Call and ask about a same-day appointment.</p></article>
+        <article class="card"><h3>Accidents &amp; Injuries</h3><p>Evaluation and treatment for sprains, cuts, falls, and other injuries.</p></article>
+        <article class="card"><h3>Men's Health</h3><p>Routine checkups and open conversations about men's health concerns.</p></article>
+        <article class="card"><h3>Weight Management</h3><p>Practical, judgment-free support to set goals and build lasting habits.</p></article>
+      </div>
+      <p class="disclaimer"><strong>Medical disclaimer:</strong> Health information on this website is for educational purposes only and is not a substitute for personalized medical advice, diagnosis, or treatment. Always talk with a healthcare provider about your own situation. In an emergency, call 911.</p>
+    </div>
+  </section>
+
+  <!-- ================= LOCATION + FORM ================= -->
+  <section class="section tint" id="location">
+    <div class="wrap">
+      <p class="notice" role="note"><strong>Temporarily Seeing Patients in Orem</strong></p>
+      <div class="loc-grid">
+        <div>
+          <h2>Location &amp; Hours</h2>
+          <address>
+            <strong>Revere Health Asthma, Allergy &amp; Immunology Building</strong><br>
+            454 W 800 N<br>Orem, UT 84057
+          </address>
+          <p>Located next to Timpanogos Regional Hospital.</p>
+          <p>For current office hours, please call <a href="tel:8018125494"><strong>801-812-5494</strong></a>.</p>
+          <p><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=454+W+800+N+Orem+UT+84057" target="_blank" rel="noopener">Get directions</a></p>
+        </div>
+
+        <div class="form-card" id="appointment">
+          <h2>Request an appointment</h2>
+          <form id="apptForm" novalidate>
+            <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><span class="err" id="e-name" role="alert"></span></div>
+            <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="801-555-1234" required><span class="err" id="e-phone" role="alert"></span></div>
+            <div class="field"><label for="language">Preferred language</label>
+              <select id="language" name="language" required><option value="">Choose one</option><option>English</option><option>Spanish</option></select><span class="err" id="e-language" role="alert"></span></div>
+            <div class="field"><label for="service">Service needed</label>
+              <select id="service" name="service" required><option value="">Choose one</option><option>Preventive Care &amp; Wellness</option><option>Same-Day &amp; Acute Care</option><option>Accidents &amp; Injuries</option><option>Men's Health</option><option>Weight Management</option><option>Other</option></select><span class="err" id="e-service" role="alert"></span></div>
+            <div class="field"><label for="when">Preferred day / time</label><input id="when" name="when" placeholder="Example: Tuesday morning" required><span class="err" id="e-when" role="alert"></span></div>
+            <div class="field"><label for="notes">Notes (optional)</label><textarea id="notes" name="notes" rows="3"></textarea><span class="hint">Please do not include private medical details here.</span></div>
+            <button class="btn btn-primary btn-lg" type="submit">Request appointment</button>
+          </form>
+          <div class="confirm" id="confirm" hidden tabindex="-1">
+            <h3>Request received</h3>
+            <p id="confirmText"></p>
+            <p>Need care today? Call <a href="tel:8018125494">801-812-5494</a>.</p>
+            <button class="btn btn-outline" type="button" id="againBtn">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><strong>Revere Health | Vineyard Family Medicine</strong><p>Dr. Jon Egbert, MD</p></div>
+    <div><p>Revere Health Asthma, Allergy &amp; Immunology Building<br>454 W 800 N, Orem, UT 84057</p><p><a href="tel:8018125494">801-812-5494</a></p></div>
+    <div><p>Care available in English and Spanish.<br>Atención disponible en español.</p></div>
+  </div>
+  <p class="wrap copy">&copy; <span id="year">2026</span> Vineyard Family Medicine. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
